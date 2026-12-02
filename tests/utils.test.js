@@ -12,6 +12,6 @@ describe('capitalize', () => {
 
 describe('sum', () => {
   test('складывает два числа', () => {
-    expect(sum(2, 3)).toBe(6);
+    expect(sum(2, 3)).toBe(5);
   });
 });
