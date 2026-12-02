@@ -1,0 +1,4 @@
+const { capitalize, sum } = require('./utils');
+
+console.log(capitalize('hello from ci/cd'));
+console.log(sum(2, 3));
